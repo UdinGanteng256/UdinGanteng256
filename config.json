@@ -1,0 +1,22 @@
+{
+  "username": "UdinGanteng256",
+  "display_name": "K1mi_@",
+  "role": "Game & Full-Stack Developer",
+  "location": "Jakarta, Indonesia",
+  "bio": "Building games in Unity & TypeScript apps",
+  "logo_style": "ascii-color",
+  "featured_repos": [
+    "LENTERA",
+    "smart-storage-cleaner",
+    "my-ecommerce-",
+    "Fragmen-Website",
+    "Arcane-Survivors",
+    "Rich-in-The-Dungeon-pt-2"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/UdinGanteng256"
+    }
+  ]
+}
