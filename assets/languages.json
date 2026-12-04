@@ -1,12 +1,12 @@
 {
-  "HTML": 71167,
-  "CSS": 100777,
-  "JavaScript": 183337,
-  "C#": 2726124,
+  "HTML": 290593,
+  "Python": 28894,
+  "C#": 2717913,
   "ShaderLab": 290622,
   "HLSL": 59919,
+  "Objective-C++": 485,
+  "JavaScript": 78829,
+  "CSS": 54879,
   "TypeScript": 385854,
-  "Shell": 2316,
-  "Wolfram Language": 15479,
-  "Objective-C++": 485
+  "Shell": 2316
 }
