@@ -48,7 +48,7 @@
 <text x="374" y="160" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Role</tspan><tspan fill="#afb8c1"> ............ </tspan><tspan fill="#1f2328">Game &amp; Full-Stack Developer</tspan></text>
 <text x="374" y="182" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Location</tspan><tspan fill="#afb8c1"> ........ </tspan><tspan fill="#1f2328">Jakarta, Indonesia</tspan></text>
 <text x="374" y="204" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Uptime</tspan><tspan fill="#afb8c1"> .......... </tspan><tspan fill="#1f2328">2 years, 2 months on GitHub</tspan></text>
-<text x="374" y="226" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Languages</tspan><tspan fill="#afb8c1"> ....... </tspan><tspan fill="#1f2328">C#, TS, ShaderLab, HTML</tspan></text>
+<text x="374" y="226" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Languages</tspan><tspan fill="#afb8c1"> ....... </tspan><tspan fill="#1f2328">C#, TS, HTML, ShaderLab</tspan></text>
 <text x="374" y="248" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Bio</tspan><tspan fill="#afb8c1"> ............. </tspan><tspan fill="#1f2328">Building games in Unity &amp; TypeScript apps</tspan></text>
 <text x="374" y="270" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">GitHub</tspan><tspan fill="#afb8c1"> .......... </tspan><tspan fill="#0969da">github.com/UdinGanteng256</tspan></text>
 <text x="374" y="302" class="mono" font-size="12.5" font-weight="700" fill="#1a7f37">GitHub Stats</text>
@@ -56,9 +56,9 @@
 <text x="649" y="324" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Stars</tspan><tspan fill="#afb8c1"> ......... </tspan><tspan fill="#1f2328">0</tspan></text>
 <text x="374" y="346" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Followers</tspan><tspan fill="#afb8c1"> ..... </tspan><tspan fill="#1f2328">8</tspan></text>
 <text x="649" y="346" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Following</tspan><tspan fill="#afb8c1"> ..... </tspan><tspan fill="#1f2328">11</tspan></text>
-<text x="374" y="368" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Commits</tspan><tspan fill="#afb8c1"> ....... </tspan><tspan fill="#1f2328">326 (1y)</tspan></text>
-<text x="649" y="368" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Active days</tspan><tspan fill="#afb8c1"> ... </tspan><tspan fill="#1f2328">100</tspan></text>
-<text x="374" y="390" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Streak</tspan><tspan fill="#afb8c1"> ........ </tspan><tspan fill="#1f2328">7d</tspan></text>
+<text x="374" y="368" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Commits</tspan><tspan fill="#afb8c1"> ....... </tspan><tspan fill="#1f2328">327 (1y)</tspan></text>
+<text x="649" y="368" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Active days</tspan><tspan fill="#afb8c1"> ... </tspan><tspan fill="#1f2328">101</tspan></text>
+<text x="374" y="390" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Streak</tspan><tspan fill="#afb8c1"> ........ </tspan><tspan fill="#1f2328">8d</tspan></text>
 <text x="649" y="390" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Best streak</tspan><tspan fill="#afb8c1"> ... </tspan><tspan fill="#1f2328">10d</tspan></text>
 <rect x="374" y="408" width="28" height="13" fill="#24292f"/>
 <rect x="402" y="408" width="28" height="13" fill="#cf222e"/>
