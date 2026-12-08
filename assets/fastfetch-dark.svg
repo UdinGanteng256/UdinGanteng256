@@ -56,10 +56,10 @@
 <text x="649" y="324" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Stars</tspan><tspan fill="#484f58"> ......... </tspan><tspan fill="#e6edf3">0</tspan></text>
 <text x="374" y="346" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Followers</tspan><tspan fill="#484f58"> ..... </tspan><tspan fill="#e6edf3">8</tspan></text>
 <text x="649" y="346" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Following</tspan><tspan fill="#484f58"> ..... </tspan><tspan fill="#e6edf3">11</tspan></text>
-<text x="374" y="368" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Commits</tspan><tspan fill="#484f58"> ....... </tspan><tspan fill="#e6edf3">330 (1y)</tspan></text>
-<text x="649" y="368" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Active days</tspan><tspan fill="#484f58"> ... </tspan><tspan fill="#e6edf3">103</tspan></text>
-<text x="374" y="390" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Streak</tspan><tspan fill="#484f58"> ........ </tspan><tspan fill="#e6edf3">10d</tspan></text>
-<text x="649" y="390" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Best streak</tspan><tspan fill="#484f58"> ... </tspan><tspan fill="#e6edf3">10d</tspan></text>
+<text x="374" y="368" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Commits</tspan><tspan fill="#484f58"> ....... </tspan><tspan fill="#e6edf3">331 (1y)</tspan></text>
+<text x="649" y="368" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Active days</tspan><tspan fill="#484f58"> ... </tspan><tspan fill="#e6edf3">104</tspan></text>
+<text x="374" y="390" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Streak</tspan><tspan fill="#484f58"> ........ </tspan><tspan fill="#e6edf3">11d</tspan></text>
+<text x="649" y="390" class="mono" font-size="12.5"><tspan fill="#58a6ff" font-weight="600">Best streak</tspan><tspan fill="#484f58"> ... </tspan><tspan fill="#e6edf3">11d</tspan></text>
 <rect x="374" y="408" width="28" height="13" fill="#30363d"/>
 <rect x="402" y="408" width="28" height="13" fill="#f85149"/>
 <rect x="430" y="408" width="28" height="13" fill="#3fb950"/>
