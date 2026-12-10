@@ -18,7 +18,7 @@
 <rect x="24" y="93" width="12" height="12" rx="3" fill="#178600"/>
 <text x="44" y="104" class="mono" font-size="13" font-weight="600" fill="#e6edf3">C#</text>
 <rect x="200" y="93" width="640" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="93" width="445.0" height="12" rx="6" fill="#178600" class="bar-fill" style="animation-delay: 0.00s"/>
+<rect x="200" y="93" width="444.9" height="12" rx="6" fill="#178600" class="bar-fill" style="animation-delay: 0.00s"/>
 <text x="916" y="104" text-anchor="end" class="mono" font-size="12.5" fill="#8b949e">69.5%</text>
 <rect x="24" y="129" width="12" height="12" rx="3" fill="#3178c6"/>
 <text x="44" y="140" class="mono" font-size="13" font-weight="600" fill="#e6edf3">TypeScript</text>
@@ -33,7 +33,7 @@
 <rect x="24" y="201" width="12" height="12" rx="3" fill="#e34c26"/>
 <text x="44" y="212" class="mono" font-size="13" font-weight="600" fill="#e6edf3">HTML</text>
 <rect x="200" y="201" width="640" height="12" rx="6" fill="#21262d"/>
-<rect x="200" y="201" width="47.4" height="12" rx="6" fill="#e34c26" class="bar-fill" style="animation-delay: 0.24s"/>
+<rect x="200" y="201" width="47.5" height="12" rx="6" fill="#e34c26" class="bar-fill" style="animation-delay: 0.24s"/>
 <text x="916" y="212" text-anchor="end" class="mono" font-size="12.5" fill="#8b949e">7.4%</text>
 <rect x="24" y="237" width="12" height="12" rx="3" fill="#f1e05a"/>
 <text x="44" y="248" class="mono" font-size="13" font-weight="600" fill="#e6edf3">JavaScript</text>
