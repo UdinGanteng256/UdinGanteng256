@@ -58,7 +58,7 @@
 <text x="649" y="346" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Following</tspan><tspan fill="#afb8c1"> ..... </tspan><tspan fill="#1f2328">11</tspan></text>
 <text x="374" y="368" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Commits</tspan><tspan fill="#afb8c1"> ....... </tspan><tspan fill="#1f2328">332 (1y)</tspan></text>
 <text x="649" y="368" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Active days</tspan><tspan fill="#afb8c1"> ... </tspan><tspan fill="#1f2328">105</tspan></text>
-<text x="374" y="390" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Streak</tspan><tspan fill="#afb8c1"> ........ </tspan><tspan fill="#1f2328">12d</tspan></text>
+<text x="374" y="390" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Streak</tspan><tspan fill="#afb8c1"> ........ </tspan><tspan fill="#1f2328">0d</tspan></text>
 <text x="649" y="390" class="mono" font-size="12.5"><tspan fill="#0969da" font-weight="600">Best streak</tspan><tspan fill="#afb8c1"> ... </tspan><tspan fill="#1f2328">12d</tspan></text>
 <rect x="374" y="408" width="28" height="13" fill="#24292f"/>
 <rect x="402" y="408" width="28" height="13" fill="#cf222e"/>
