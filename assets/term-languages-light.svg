@@ -23,7 +23,7 @@
 <rect x="24" y="129" width="12" height="12" rx="3" fill="#0969da"/>
 <text x="44" y="140" class="mono" font-size="13" font-weight="600" fill="#1f2328">GDScript</text>
 <rect x="200" y="129" width="640" height="12" rx="6" fill="#eaeef2"/>
-<rect x="200" y="129" width="114.9" height="12" rx="6" fill="#0969da" class="bar-fill" style="animation-delay: 0.08s"/>
+<rect x="200" y="129" width="114.8" height="12" rx="6" fill="#0969da" class="bar-fill" style="animation-delay: 0.08s"/>
 <text x="916" y="140" text-anchor="end" class="mono" font-size="12.5" fill="#656d76">17.9%</text>
 <rect x="24" y="165" width="12" height="12" rx="3" fill="#3572A5"/>
 <text x="44" y="176" class="mono" font-size="13" font-weight="600" fill="#1f2328">Python</text>
@@ -39,7 +39,7 @@
 <text x="44" y="248" class="mono" font-size="13" font-weight="600" fill="#1f2328">ShaderLab</text>
 <rect x="200" y="237" width="640" height="12" rx="6" fill="#eaeef2"/>
 <rect x="200" y="237" width="32.3" height="12" rx="6" fill="#a855f7" class="bar-fill" style="animation-delay: 0.32s"/>
-<text x="916" y="248" text-anchor="end" class="mono" font-size="12.5" fill="#656d76">5.1%</text>
+<text x="916" y="248" text-anchor="end" class="mono" font-size="12.5" fill="#656d76">5.0%</text>
 <rect x="24" y="273" width="12" height="12" rx="3" fill="#e34c26"/>
 <text x="44" y="284" class="mono" font-size="13" font-weight="600" fill="#1f2328">HTML</text>
 <rect x="200" y="273" width="640" height="12" rx="6" fill="#eaeef2"/>
